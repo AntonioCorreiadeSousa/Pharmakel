@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pharmakel Farmácia – Saúde, cuidado e bem-estar para você e sua família. Atendimento de qualidade com os melhores produtos farmacêuticos. Entre em contato via WhatsApp." />
+  <meta name="keywords" content="farmácia, pharmakel, medicamentos, saúde, bem-estar, manipulação, drogaria" />
+  <meta property="og:title" content="Pharmakel Farmácia" />
+  <meta property="og:description" content="Saúde e bem-estar para você e sua família. Entre em contato pelo WhatsApp!" />
+  <meta property="og:type" content="website" />
+   <link rel="stylesheet" href="style.css" />
+  <title>Pharmakel Farmácia | Saúde & Bem-Estar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  </head>
+<body>
+ 
+<!-- HEADER -->
+<header>
+  <a href="#inicio" class="logo">
+    <div class="logo-cruz">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="9" y="2" width="6" height="20" rx="2" fill="white"/>
+        <rect x="2" y="9" width="20" height="6" rx="2" fill="white"/>
+      </svg>
+    </div>
+    <span class="logo-texto">Pharma<span>kel</span></span>
+  </a>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+    <a href="#biovitta">Clínica</a>
+    <button class="btn-carrinho" id="btnCarrinho" onclick="toggleCarrinho()" aria-label="Carrinho de compras">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="carrinho-badge" id="carrinhoBadge">0</span>
+    </button>
+    <a href="https://wa.me/5599988577894?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20mais%20informações." target="_blank" class="btn-wpp-header">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </nav>
+</header>
+ 
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+        Sua Farmácia de Confiança
+      </div>
+      <h1>Cuidando da sua <em>saúde</em> com dedicação</h1>
+      <p>Na Pharmakel você encontra os melhores medicamentos, produtos de saúde e atendimento especializado. Fale conosco agora mesmo pelo WhatsApp!</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/5599988577894?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20atendimento." target="_blank" class="btn-principal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Fale Agora no WhatsApp
+        </a>
+        <a href="#servicos" class="btn-secundario">Nossos Serviços</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="cruz-container">
+        <div class="cruz-anel cruz-anel-1"></div>
+        <div class="cruz-anel cruz-anel-2"></div>
+        <div class="cruz-anel cruz-anel-3"></div>
+        <div class="cruz-centro">
+          <div class="cruz-icone">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="30" y="8" width="20" height="64" rx="6" fill="white" opacity="0.95"/>
+              <rect x="8" y="30" width="64" height="20" rx="6" fill="white" opacity="0.95"/>
+            </svg>
+          </div>
+        </div>
+        <div class="hero-badges">
+          <div class="badge">
+            <span class="badge-icon">💊</span>
+            <div>
+              <div class="badge-text">Medicamentos</div>
+              <div class="badge-sub">Grande variedade</div>
+            </div>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">🚚</span>
+            <div>
+              <div class="badge-text">Atendimento</div>
+              <div class="badge-sub">Rápido e eficiente</div>
+            </div>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">✅</span>
+            <div>
+              <div class="badge-text">Confiança</div>
+              <div class="badge-sub">Anos de cuidado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-inner">
+    <div>
+      <div class="stat-num">+5000</div>
+      <div class="stat-label">Clientes atendidos</div>
+    </div>
+    <div>
+      <div class="stat-num">+500</div>
+      <div class="stat-label">Produtos disponíveis</div>
+    </div>
+    <div>
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Produtos de qualidade</div>
+    </div>
+    <div>
+      <div class="stat-num"> 7 dias</div>
+      <div class="stat-label">Atendimento por semana</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SERVIÇOS / MEDICAMENTOS -->
+<section class="servicos" id="servicos">
+  <div class="secao-topo">
+    <div class="secao-tag">O que oferecemos</div>
+    <h2 class="secao-titulo">Tudo que você precisa<br><span>em um só lugar</span></h2>
+    <p class="secao-sub">Na Pharmakel você encontra desde medicamentos até produtos de beleza e bem-estar, com atendimento humanizado.</p>
+  </div>
+  <div class="cards-grid">
+    <div class="card card-produto">
+      <div class="card-icone">💊</div>
+      <h3>Medicamentos</h3>
+      <p>Amplo estoque de medicamentos de referência, genéricos e similares com os melhores preços e orientação farmacêutica.</p>
+      <div class="card-preco">#</div>
+      <button class="btn-add-cart" onclick="adicionarCarrinho('Medicamentos', 5.90)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Adicionar ao Carrinho
+      </button>
+    </div>
+    <div class="card card-produto">
+      <div class="card-icone">🧴</div>
+      <h3>Dermocosméticos</h3>
+      <p>Linha completa de produtos para cuidado com a pele, cabelo e corpo das melhores marcas do mercado.</p>
+      <div class="card-preco">#</div>
+      <button class="btn-add-cart" onclick="adicionarCarrinho('Dermocosméticos', 19.90)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Adicionar ao Carrinho
+      </button>
+    </div>
+    <div class="card card-produto">
+      <div class="card-icone">🩺</div>
+      <h3>Produtos de Saúde</h3>
+      <p>Equipamentos, suplementos, vitaminas e tudo para cuidar da sua saúde com qualidade e segurança.</p>
+      <div class="card-preco">#</div>
+      <button class="btn-add-cart" onclick="adicionarCarrinho('Produtos de Saúde', 12.90)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Adicionar ao Carrinho
+      </button>
+    </div>
+    <div class="card card-produto">
+      <div class="card-icone">👶</div>
+      <h3>Linha Infantil</h3>
+      <p>Produtos especialmente selecionados para o cuidado dos pequenos, com segurança e carinho para toda a família.</p>
+      <div class="card-preco">#</div>
+      <button class="btn-add-cart" onclick="adicionarCarrinho('Linha Infantil', 8.90)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Adicionar ao Carrinho
+      </button>
+    </div>
+    <div class="card card-produto">
+      <div class="card-icone">💉</div>
+      <h3>Medicamentos Controlados</h3>
+      <p>Atendimento especializado e seguro para receitas controladas, com toda a orientação que você precisa.</p>
+      <div class="card-preco">Consulte nossos preços</div>
+      <button class="btn-add-cart" onclick="adicionarCarrinho('Medicamentos Controlados', 0)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Solicitar Orçamento
+      </button>
+    </div>
+    <div class="card card-produto">
+      <div class="card-icone">📋</div>
+      <h3>Orientação Farmacêutica</h3>
+      <p>Nossa equipe está pronta para orientar você sobre o uso correto dos medicamentos e cuidados com a saúde.</p>
+      <div class="card-preco">Serviço gratuito</div>
+      <button class="btn-add-cart btn-add-cart-gratis" onclick="adicionarCarrinho('Orientação Farmacêutica', 0)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Solicitar Atendimento
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- PAINEL CARRINHO -->
+<div class="carrinho-overlay" id="carrinhoOverlay" onclick="fecharCarrinho()"></div>
+<div class="carrinho-painel" id="carrinhoPainel">
+  <div class="carrinho-header">
+    <h3>🛒 Meu Carrinho</h3>
+    <button class="carrinho-fechar" onclick="fecharCarrinho()">✕</button>
+  </div>
+  <div class="carrinho-itens" id="carrinhoItens">
+    <div class="carrinho-vazio">
+      <div style="font-size:3rem">🛒</div>
+      <p>Seu carrinho está vazio</p>
+      <span>Adicione produtos para continuar</span>
+    </div>
+  </div>
+  <div class="carrinho-footer" id="carrinhoFooter" style="display:none">
+    <div class="carrinho-total">
+      <span>Total:</span>
+      <strong id="carrinhoTotal">R$ 0,00</strong>
+    </div>
+    <div class="pix-info">
+      <div class="pix-badge">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#1a7a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Pagamento via PIX disponível
+      </div>
+      <p class="pix-texto">Pague com PIX e ganhe agilidade no atendimento!</p>
+    </div>
+    <button class="btn-finalizar" onclick="finalizarPedido()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Enviar Pedido pelo WhatsApp
+    </button>
+  </div>
+</div>
+
+<!-- BIOVITTA -->
+<section class="biovitta" id="biovitta">
+  <div class="biovitta-inner">
+    <div class="biovitta-content">
+      <div class="secao-tag biovitta-tag">Parceria de Saúde</div>
+      <h2>Clínica <span>Biovitta</span></h2>
+      <p>Ao lado da Pharmakel, a <strong>Clínica Biovitta</strong> oferece atendimento médico especializado com toda a comodidade que você merece. Consulte-se com especialistas e já retire seus medicamentos na farmácia!</p>
+      <div class="biovitta-destaque">
+        <div class="biovitta-item">
+          <span class="biovitta-icone">🩺</span>
+          <div>
+            <strong>Atendimento Especializado</strong>
+            <p>Clínicos e especialistas prontos para cuidar da sua saúde</p>
+          </div>
+        </div>
+        <div class="biovitta-item">
+          <span class="biovitta-icone">⚡</span>
+          <div>
+            <strong>Pagamento via PIX</strong>
+            <p>Praticidade e rapidez na hora de pagar sua consulta</p>
+          </div>
+        </div>
+        <div class="biovitta-item">
+          <span class="biovitta-icone">📍</span>
+          <div>
+            <strong>Ao lado da Pharmakel</strong>
+            <p>Consulta e medicamentos no mesmo lugar, sem complicação</p>
+          </div>
+        </div>
+      </div>
+      <div class="biovitta-btns">
+        <a href="https://wa.me/5599988577894?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20Clínica%20Biovitta%20e%20agendar%20uma%20consulta." target="_blank" class="btn-biovitta-wpp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar Consulta
+        </a>
+        <a href="https://maps.app.goo.gl/S3q99XBZuADQWiup8" target="_blank" class="btn-biovitta-maps">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Ver no Mapa
+        </a>
+      </div>
+    </div>
+    <div class="biovitta-visual">
+      <div class="biovitta-card-grande">
+        <div class="biovitta-logo-area">
+          <div class="biovitta-cruz">
+            <svg viewBox="0 0 60 60" fill="none"><rect x="22" y="5" width="16" height="50" rx="4" fill="white" opacity="0.9"/><rect x="5" y="22" width="50" height="16" rx="4" fill="white" opacity="0.9"/></svg>
+          </div>
+          <div>
+            <div class="biovitta-nome">Clínica Biovitta</div>
+            <div class="biovitta-sub">Saúde & Bem-estar</div>
+          </div>
+        </div>
+        <div class="biovitta-pix-destaque">
+          <div class="pix-icon-grande">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="pix-titulo">Aceitamos PIX</div>
+            <div class="pix-sub">Pagamento rápido e seguro</div>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/S3q99XBZuADQWiup8" target="_blank" class="biovitta-mapa-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Ver localização no Google Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="contato-inner">
+    <div class="contato-info">
+      <div class="secao-tag">Fale Conosco</div>
+      <h2>Atendimento via <span>WhatsApp</span></h2>
+      <p>Entre em contato agora mesmo! Nossa equipe está pronta para te atender com agilidade e atenção. Clique no número desejado e inicie uma conversa.</p>
+      <div class="wpp-cards">
+        <a href="https://wa.me/5599988577894?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20atendimento." target="_blank" class="wpp-card">
+          <div class="wpp-card-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="wpp-card-info">
+            <div class="wpp-card-label">WhatsApp Número 1</div>
+            <div class="wpp-card-num">(99) 9 8857-7894</div>
+          </div>
+          <div class="wpp-card-seta">→</div>
+        </a>
+        <a href="https://wa.me/5599981585277?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20atendimento." target="_blank" class="wpp-card">
+          <div class="wpp-card-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="wpp-card-info">
+            <div class="wpp-card-label">(99)9 8857-7894</div>
+            <div class="wpp-card-num">(99) 9 8158-5277</div>
+          </div>
+          <div class="wpp-card-seta">→</div>
+        </a>
+      </div>
+    </div>
+    <div class="contato-visual">
+      <div class="mapa-card">
+        <div class="mapa-titulo">
+          🕐 Horário de Funcionamento
+        </div>
+        <div class="horarios">
+          <div class="horario-item">
+            <span class="horario-dia">Segunda a domingo</span>
+            <span class="horario-hora">07:00 – 23:00</span>
+          </div>
+          <div class="horario-item">
+            <span class="horario-dia">Domingo</span>
+            <span class="horario-hora">07:00 – 23:00</span>
+          </div>
+
+        </div>
+        <div style="margin-top:24px; padding:16px; background:white; border-radius:12px; display:flex; align-items:center; gap:12px;">
+          <span style="font-size:1.5rem">📍</span>
+          <div>
+            <div style="font-weight:600; color:#1a2e24; font-size:0.9rem;">Localização</div>
+            <div style="color:#4a5568; font-size:0.85rem; margin-top:2px;">Atendemos presencialmente e pelo WhatsApp</div>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/S3q99XBZuADQWiup8" target="_blank" class="btn-mapa-contato">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Como Chegar — Ver no Google Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Pharma<span>kel</span></div>
+        <div class="footer-slogan">Saúde e cuidado para sua família</div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#biovitta">Clínica Biovitta</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-links">
+        <h4>WhatsApp</h4>
+        <a href="https://wa.me/5599988577894" target="_blank">(99) 9 8857-7894</a>
+        <a href="https://wa.me/5599981585277" target="_blank">(99) 9 8158-5277</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Pharmakel Farmácia. Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+ 
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<div class="wpp-float">
+  <div class="wpp-float-menu" id="wppMenu">
+    <div class="wpp-float-titulo">Fale conosco</div>
+    <a href="https://wa.me/5599988577894?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20atendimento." target="_blank" class="wpp-float-link">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>(99) 9 8857-7894</span>
+    </a>
+    <a href="https://wa.me/5599981585277?text=Olá!%20Vim%20pelo%20site%20da%20Pharmakel%20e%20gostaria%20de%20atendimento." target="_blank" class="wpp-float-link">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>(99) 9 8158-5277</span>
+    </a>
+  </div>
+  <button class="wpp-btn" id="wppToggle" aria-label="Abrir WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </button>
+</div>
+ 
+<script>
+  // WhatsApp float menu
+  const btn = document.getElementById('wppToggle');
+  const menu = document.getElementById('wppMenu');
+  btn.addEventListener('click', () => menu.classList.toggle('ativo'));
+  document.addEventListener('click', (e) => {
+    if (!btn.contains(e.target) && !menu.contains(e.target)) menu.classList.remove('ativo');
+  });
+
+  // Carrinho de compras
+  let carrinho = [];
+
+  function toggleCarrinho() {
+    const painel = document.getElementById('carrinhoPainel');
+    const overlay = document.getElementById('carrinhoOverlay');
+    painel.classList.toggle('aberto');
+    overlay.classList.toggle('ativo');
+  }
+
+  function fecharCarrinho() {
+    document.getElementById('carrinhoPainel').classList.remove('aberto');
+    document.getElementById('carrinhoOverlay').classList.remove('ativo');
+  }
+
+  function adicionarCarrinho(nome, preco) {
+    const idx = carrinho.findIndex(i => i.nome === nome);
+    if (idx >= 0) {
+      carrinho[idx].qtd++;
+    } else {
+      carrinho.push({ nome, preco, qtd: 1 });
+    }
+    renderCarrinho();
+    atualizarBadge();
+
+    // Animação no botão
+    const btns = document.querySelectorAll('.btn-add-cart');
+    btns.forEach(b => {
+      if (b.textContent.includes(nome.substring(0,5)) || b.getAttribute('onclick')?.includes(nome.substring(0,5))) {
+        b.classList.add('adicionado');
+        setTimeout(() => b.classList.remove('adicionado'), 1000);
+      }
+    });
+
+    // Abre painel
+    document.getElementById('carrinhoPainel').classList.add('aberto');
+    document.getElementById('carrinhoOverlay').classList.add('ativo');
+  }
+
+  function removerItem(idx) {
+    carrinho.splice(idx, 1);
+    renderCarrinho();
+    atualizarBadge();
+  }
+
+  function alterarQtd(idx, delta) {
+    carrinho[idx].qtd += delta;
+    if (carrinho[idx].qtd <= 0) carrinho.splice(idx, 1);
+    renderCarrinho();
+    atualizarBadge();
+  }
+
+  function atualizarBadge() {
+    const total = carrinho.reduce((s, i) => s + i.qtd, 0);
+    const badge = document.getElementById('carrinhoBadge');
+    badge.textContent = total;
+    badge.style.display = total > 0 ? 'flex' : 'none';
+  }
+
+  function renderCarrinho() {
+    const container = document.getElementById('carrinhoItens');
+    const footer = document.getElementById('carrinhoFooter');
+
+    if (carrinho.length === 0) {
+      container.innerHTML = `<div class="carrinho-vazio"><div style="font-size:3rem">🛒</div><p>Seu carrinho está vazio</p><span>Adicione produtos para continuar</span></div>`;
+      footer.style.display = 'none';
+      return;
+    }
+
+    footer.style.display = 'block';
+    let html = '';
+    let totalGeral = 0;
+
+    carrinho.forEach((item, idx) => {
+      const subtotal = item.preco * item.qtd;
+      totalGeral += subtotal;
+      html += `
+        <div class="carrinho-item">
+          <div class="carrinho-item-info">
+            <div class="carrinho-item-nome">${item.nome}</div>
+            <div class="carrinho-item-preco">${item.preco > 0 ? 'R$ ' + item.preco.toFixed(2).replace('.', ',') : 'Sob consulta'}</div>
+          </div>
+          <div class="carrinho-item-controles">
+            <button onclick="alterarQtd(${idx}, -1)">−</button>
+            <span>${item.qtd}</span>
+            <button onclick="alterarQtd(${idx}, +1)">+</button>
+            <button class="remover-item" onclick="removerItem(${idx})">🗑</button>
+          </div>
+        </div>`;
+    });
+
+    container.innerHTML = html;
+    document.getElementById('carrinhoTotal').textContent = 'R$ ' + totalGeral.toFixed(2).replace('.', ',');
+  }
+
+  function finalizarPedido() {
+    if (carrinho.length === 0) return;
+    let msg = 'Olá! Vim pelo site da Pharmakel e gostaria de fazer um pedido:%0A%0A';
+    carrinho.forEach(i => {
+      msg += `▪ ${i.nome} (x${i.qtd})${i.preco > 0 ? ' — R$ ' + (i.preco * i.qtd).toFixed(2).replace('.', ',') : ' — Sob consulta'}%0A`;
+    });
+    const total = carrinho.reduce((s, i) => s + i.preco * i.qtd, 0);
+    msg += `%0ATotal estimado: R$ ${total.toFixed(2).replace('.', ',')}%0A%0AForma de pagamento preferida: PIX`;
+    window.open(`https://wa.me/5599988577894?text=${msg}`, '_blank');
+  }
+
+  // Init badge
+  atualizarBadge();
+</script>
+ 
+</body>
+</html>
